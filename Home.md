@@ -140,11 +140,19 @@ INSTALL_ROOT
 
 INSTALL目录、PACKAGES目录，为方便起见，全部创建在“D:/Origin”文件夹下；
 
-    2、设置环境变量：添加环境变量 ORIGIN_BUILD_ROOT = D:/Origin/Build; ORIGIN_INSTALL_ROOT = D:/Origin/Install; 
+    2、设置环境变量：添加环境变量 
 
-ORIGIN_PACKAGES_ROOT = D:/Origin/Packages; ORIGIN_ARCHITECTURE = x64(x86);  ORIGIN_BUILD_TYPE = 
+ORIGIN_BUILD_ROOT = D:/Origin/Build;
 
-release(debug); 具体路径根据实际情况设定。后期持续改进更新，写成脚本！
+ORIGIN_INSTALL_ROOT = D:/Origin/Install; 
+
+ORIGIN_PACKAGES_ROOT = D:/Origin/Packages; 
+
+ORIGIN_ARCHITECTURE = x64(x86);  
+
+ORIGIN_BUILD_TYPE = release(debug); 
+
+      具体路径根据实际情况设定。后期持续改进更新，写成脚本！
 
     3、新建一个工程，在Project下创建目录，例如sqlite3，将源码拷贝到相关目录下，目录结构根据实际情况而定，编写相应的
 
