@@ -155,9 +155,9 @@ ORIGIN_BUILD_TYPE = release(debug);
 
       具体路径根据实际情况设定。后期持续改进更新，写成脚本！
 
-    3、新建一个工程，在Project下创建目录，例如sqlite3，将源码拷贝到相关目录下，目录结构根据实际情况而定，
+    3、新建一个工程，在Project下创建目录，例如sqlite3，将源码拷贝到相关目录下，目录结构根据实际
 
-编写相应的CMakeList.txt。
+情况而定，编写相应的CMakeList.txt。
 
      lib库参见sqlite3的CMakeList.txt；exe 参见 OrgDataComm的CMakeList.txt; 持续改进更新！
 
