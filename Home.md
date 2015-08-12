@@ -71,10 +71,28 @@ Origin目录下包括
 
 第二部分：
     熟悉Origin的目录结构之后，接下来就是如何进行开发的问题。
-    1、创建目录：代码拷贝到本地之后，例如是拷贝到D:/Origin下，版本库内只有Projects和CMake目录，需要自己创建BUILD目录、INSTALL目录、PACKAGES目录，为方便起见，全部创建在“D:/Origin”文件夹下；
-    2、设置环境变量：添加环境变量 ORIGIN_BUILD_ROOT = D:/Origin/Build; ORIGIN_INSTALL_ROOT = D:/Origin/Install; ORIGIN_PACKAGES_ROOT = D:/Origin/Packages; ORIGIN_ARCHITECTURE = x64(x86);  ORIGIN_BUILD_TYPE = release(debug); 具体路径根据实际情况设定。后期持续改进更新，写成脚本！
-    3、新建一个工程，在Project下创建目录，例如sqlite3，将源码拷贝到相关目录下，目录结构根据实际情况而定，编写相应的CMakeList.txt，lib库参见sqlite3的CMakeList.txt, exe 参见 OrgDataComm的CMakeList.txt; 持续改进更新！
-    4、利用CMake生成工程（略），如果使用VS2010的话，需要注意.Net兼容问题，如果安装了.Net4.5，将VS2010下的两个cvtres.exe删除或该名！！！
+
+    1、创建目录：代码拷贝到本地之后，例如是拷贝到D:/Origin下，版本库内只有Projects和CMake目录，需要自己创建BUILD目录、
+
+INSTALL目录、PACKAGES目录，为方便起见，全部创建在“D:/Origin”文件夹下；
+
+    2、设置环境变量：添加环境变量 ORIGIN_BUILD_ROOT = D:/Origin/Build; ORIGIN_INSTALL_ROOT = D:/Origin/Install; 
+
+ORIGIN_PACKAGES_ROOT = D:/Origin/Packages; ORIGIN_ARCHITECTURE = x64(x86);  ORIGIN_BUILD_TYPE = 
+
+release(debug); 具体路径根据实际情况设定。后期持续改进更新，写成脚本！
+
+    3、新建一个工程，在Project下创建目录，例如sqlite3，将源码拷贝到相关目录下，目录结构根据实际情况而定，编写相应的
+
+CMakeList.txt，lib库参见sqlite3的CMakeList.txt, exe 参见 OrgDataComm的CMakeList.txt; 持续改进更新！
+
+    4、利用CMake生成工程（略），如果使用VS2010的话，需要注意.Net兼容问题，如果安装了.Net4.5，将VS2010下的两个cvtres.exe
+
+删除或该名！！！
+
 C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\cvtres.exe
+
 C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64\cvtres.exe
+
     5、如果需要生成发布包，下载NSIS工具安装！
+
